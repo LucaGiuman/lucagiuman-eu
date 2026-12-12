@@ -10,3 +10,7 @@
 #
 # In questo file vanno solo redirect di percorso, es:
 # /vecchia-pagina /nuova-pagina 301
+
+# 2026-12-12 — percorsi che Google conosce come 404 (Search Console)
+/sitemap /sitemap.xml 301
+/home / 301
