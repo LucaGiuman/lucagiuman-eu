@@ -1,6 +1,8 @@
 # robots.txt — lucagiuman.eu
 # https://lucagiuman.eu
 User-agent: *
+# Content Signals (contentsignals.org): ricerca e uso nelle risposte generate consentiti, addestramento no
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 # Sitemap
